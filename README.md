@@ -24,4 +24,8 @@ Login, products, sorting, cart, checkout, menu and footer.
 | Product images do not match | High |
 | Product description do not match | High | 
 
-
+## Test Summary
+- Total test cases: 34
+- Passed: 31
+- Failed: 3
+- Bugs logged: 5
