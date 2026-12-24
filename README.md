@@ -8,7 +8,7 @@ Login, products, sorting, cart, checkout, menu and footer.
 ## Files
 - SauceDemo - Test_Scenario
 - Test_Case_SauceDemo
-- `bug_images/`: screenshots of bugs
+- bug_images
 
 ## Tools
 - Spreadsheet for test cases
@@ -21,7 +21,7 @@ Login, products, sorting, cart, checkout, menu and footer.
 |---|---|
 | Login error message is cut off | Low |
 | Terms of Service and Privacy Policy links do not work | Low |
-| Product images do not match for `problem_user` | Medium |
+| Product images do not match | High |
+| Product description do not match | High | 
 
-## Screenshot
-![Login error message is cut off](bug_images/bug1.png)
+
